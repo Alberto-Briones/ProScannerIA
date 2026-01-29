@@ -2,6 +2,14 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- PERMISOS -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- CAMERA REQUIRED -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="true" />
+
+
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,16 +20,20 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ProScannerIA"
         tools:targetApi="31">
+
+        <!-- SPLASH -->
         <activity
-            android:name=".controller.MainActivity"
+            android:name=".controller.SplashActivity"
             android:exported="true"
             android:theme="@style/Theme.ProScannerIA">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-    </application>
 
+        <!-- DOCUMENTS -->
+        <activity
+            android:name=".controller.Documents"/>
+    </application>
 </manifest>

@@ -4,11 +4,11 @@
 
     <!-- PERMISOS -->
     <uses-permission android:name="android.permission.CAMERA" />
+
     <!-- CAMERA REQUIRED -->
     <uses-feature
         android:name="android.hardware.camera"
         android:required="true" />
-
 
     <application
         android:allowBackup="true"
@@ -20,7 +20,6 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ProScannerIA"
         tools:targetApi="31">
-
         <!-- SPLASH -->
         <activity
             android:name=".controller.SplashActivity"
@@ -34,6 +33,8 @@
 
         <!-- DOCUMENTS -->
         <activity
-            android:name=".controller.Documents"/>
+            android:name=".controller.DocumentsActivity"/>
+
+
     </application>
 </manifest>

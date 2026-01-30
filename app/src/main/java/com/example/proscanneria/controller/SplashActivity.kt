@@ -14,7 +14,7 @@ class SplashActivity : AppCompatActivity() {
         setContentView(R.layout.splashactivity)
 
         Handler(Looper.getMainLooper()).postDelayed({
-            val intent = Intent(this, Documents::class.java)
+            val intent = Intent(this, DocumentsActivity::class.java)
             startActivity(intent)
             finish()
         }, 2500)

@@ -35,6 +35,8 @@
         <activity
             android:name=".controller.DocumentsActivity"/>
 
+        <activity android:name=".controller.CameraActivity"></activity>
+
 
     </application>
 </manifest>
